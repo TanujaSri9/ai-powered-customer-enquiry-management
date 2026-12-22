@@ -55,7 +55,7 @@ flowchart TD
     G --> H{Priority Check}
     H -->|Urgent| I[Urgent Admin Email]
     H -->|High| J[High Priority Admin Email]
-    H -->|Normal| K[Regular Follow-up]
+    H -->|Normal| K[No Admin Alert - End]
 ```
 
 ## 3. Error Handling Architecture
