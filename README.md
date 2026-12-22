@@ -54,7 +54,7 @@ flowchart TD
     G --> H{Priority Assessment}
     H -->|Urgent| I[Urgent Admin Notification]
     H -->|High| J[High Priority Admin Notification]
-    H -->|Normal| K[No Admin Alert - End]
+    H -->|Normal| K[Regular Follow-up Queue]
 
     L[n8n Error Trigger Workflow] --> M[Administrator Error Notification]
 ```
