@@ -69,6 +69,22 @@ flowchart TD
 
 ![Error Handler](docs/screenshots/workflow-02-error-handler.png)
 
+## Sample Email Notifications
+
+### Customer Acknowledgement
+
+![Customer Acknowledgement](docs/screenshots/customer-acknowledgement-email.png)
+
+### Administrator Priority Alert
+
+![Admin Priority Alert](docs/screenshots/admin-priority(Urgent)-alert.png)
+
+![Admin Priority Alert](docs/screenshots/admin-priority(High)-alert.png)
+
+### Error Notification
+
+![Error Notification](docs/screenshots/error-notification-email.png)
+
 ## AI Classification Logic
 
 Google Gemini analyses the customer's selected service, expected timeline, enquiry description and reported business impact.
