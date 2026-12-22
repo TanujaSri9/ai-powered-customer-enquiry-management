@@ -59,6 +59,16 @@ flowchart TD
     L[n8n Error Trigger Workflow] --> M[Administrator Error Notification]
 ```
 
+## Workflow Screenshots
+
+### Workflow 01 – Customer Enquiry Intake
+
+![Customer Enquiry Intake](docs/screenshots/workflow-01-customer-enquiry-intake.png)
+
+### Workflow 02 – Error Handler
+
+![Error Handler](docs/screenshots/workflow-02-error-handler.png)
+
 ## AI Classification Logic
 
 Google Gemini analyses the customer's selected service, expected timeline, enquiry description and reported business impact.
