@@ -1,0 +1,61 @@
+{
+  "name": "02 - Customer Enquiry Error Handler",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "12de55c3-c36a-4f80-96d6-e7800e8046a6",
+      "name": "Error Trigger"
+    },
+    {
+      "parameters": {
+        "sendTo": "admin@example.com",
+        "subject": "🚨 Customer Enquiry Automation – Workflow Failure",
+        "emailType": "text",
+        "message": "=WORKFLOW FAILURE ALERT \nAn error occurred in the Customer Enquiry Management System.\nWORKFLOW DETAILS\nWorkflow Name: {{ $json.workflow.name }}  \nExecution ID: {{ $json.execution.id }} \nFailed Node: {{ $json.execution.lastNodeExecuted }} \nError Message: {{ $json.execution.error.message }} \nExecution URL: {{ $json.execution.url }}  \nPlease investigate the failed execution and take appropriate action. \nThis is an automated notification. Customer Enquiry Management System",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        224,
+        0
+      ],
+      "id": "8b66a98c-1d31-4199-9174-637a80691923",
+      "name": "Send a message",
+      "webhookId": "eebbf4fd-1f8d-4627-ac86-1a7663862e3c"
+      
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "f4454a4b-671b-4cbb-9faa-44efdfdc57b6",
+  "meta": {
+    "templateCredsSetupCompleted": true    
+  },
+  "nodeGroups": [],
+  "id": "GhoOFRm4jQbThoxG",
+  "tags": []
+}
