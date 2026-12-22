@@ -41,6 +41,7 @@ The system collects customer enquiries, validates and stores the information, us
 | GitHub | Project documentation and version control |
 
 ## System Architecture
+![System Architecture](docs/system-architecture.png)
 
 ```mermaid
 flowchart TD
