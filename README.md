@@ -140,21 +140,24 @@ ai-powered-customer-enquiry-management/
 │
 ├── README.md
 │
-├── workflows/
-│   ├── customer-enquiry-intake.json
-│   ├── error-handler.json
-│   └── README.md
-│
 ├── database/
 │   └── schema.sql
 │
-├── docs/
-│   ├── architecture/
-│   ├── screenshots/
-│   └── test-cases.md
+├── workflows/
+│   ├── 01-Customer-Enquiry-Intake.json
+│   ├── 02-Customer-Enquiry-Error-Handler.json
+│   └── README.md
 │
-└── assets/
-    └── project-images/
+└── docs/
+    ├── test_cases.md
+    ├── system-architecture.png
+    │
+    └── screenshots/
+        ├── workflow-01-customer-enquiry-intake.png
+        ├── workflow-02-error-handler.png
+        ├── customer-acknowledgement-email.png
+        ├── admin-priority-alert.png
+        └── error-notification-email.png
 ```
 
 ## Testing
